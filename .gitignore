@@ -28,3 +28,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+/src/base.txt
+/src/measurements.txt
+/src/measurements-test.txt
+/src/my_base.txt
